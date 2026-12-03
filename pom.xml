@@ -40,7 +40,7 @@
         <maven.javadoc.skip>false</maven.javadoc.skip>
         <jeap-messaging.version>19.39.0</jeap-messaging.version>
         <jeap-messaging-outbox.version>18.40.0</jeap-messaging-outbox.version>
-        <jeap-starter.version>25.37.0</jeap-starter.version>
+        <jeap-starter.version>25.38.0</jeap-starter.version>
     </properties>
 
     <modules>
