@@ -13,6 +13,7 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - update jeap-messaging from 19.50.0 to 19.50.1
 - update jeap-crypto from 11.46.0 to 11.46.1
 - update jeap-spring-boot-vault-starter from 25.47.0 to 25.47.1
+- update jeap-messaging-outbox from 18.50.0 to 18.50.1
 
 ## [11.50.0] - 2026-12-12
 
