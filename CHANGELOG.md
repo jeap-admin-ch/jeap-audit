@@ -12,6 +12,8 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   an encrypted message type is serialized without record headers.
 - Documented the rotation of the publisher certificate and that encryption requires record headers.
 - update jeap-messaging-outbox from 18.51.0 to 19.0.0
+  The outbox now requires the table `deferred_message_header` in the schema of the application, see the migration of the outbox
+  documentation. The test schema of the transactional outbox starter was extended accordingly.
 - Message types whose producer contract declares an `encryptionKeyId` are now signed and encrypted with jeap-crypto when they are
   put into the outbox. Previously they were stored and sent in plain text (Confluent) or could not be enqueued (Glue,
   `NullPointerException`). The signature and encryption headers are stored in `deferred_message_header` and sent unchanged by the
