@@ -39,7 +39,7 @@
     <properties>
         <maven.javadoc.skip>false</maven.javadoc.skip>
         <jeap-messaging.version>19.55.1</jeap-messaging.version>
-        <jeap-messaging-outbox.version>19.4.0</jeap-messaging-outbox.version>
+        <jeap-messaging-outbox.version>19.4.1</jeap-messaging-outbox.version>
         <jeap-starter.version>25.50.0</jeap-starter.version>
     </properties>
 
