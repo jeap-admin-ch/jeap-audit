@@ -8,8 +8,8 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [11.56.0] - 2026-12-18
 
 ### Changed
-
 - Update parent from 15.1.1 to 15.2.0
+- update jeap-starter from 25.49.0 to 25.50.0
 
 ## [11.55.0] - 2026-12-17
 ### Changed
